@@ -1,0 +1,99 @@
+{
+  "eta=0.0": {
+    "Optimal (DP)": {
+      "objective": 58.89026726552725,
+      "pnl_mean": 59.901437115527244,
+      "pnl_std": 7.567134747862701,
+      "final_inv_std": 3.409918812816516,
+      "max_abs_inv": 5.13575
+    },
+    "Avellaneda-Stoikov": {
+      "objective": 56.80274964965616,
+      "pnl_mean": 57.24618254965616,
+      "pnl_std": 6.373781110643823,
+      "final_inv_std": 2.9666898573999942,
+      "max_abs_inv": 4.0658
+    },
+    "Symmetric": {
+      "objective": 55.39101355697866,
+      "pnl_mean": 59.91280870697866,
+      "pnl_std": 11.32997153984816,
+      "final_inv_std": 5.776356789534386,
+      "max_abs_inv": 8.13865
+    },
+    "SARSA agent": {
+      "objective": 57.39756057548819,
+      "pnl_mean": 58.2868382454882,
+      "pnl_std": 7.432918488292716,
+      "final_inv_std": 2.7311929631577443,
+      "max_abs_inv": 4.792620000000001,
+      "objective_by_seed": [
+        57.27,
+        57.42,
+        57.45,
+        57.41,
+        57.44
+      ]
+    },
+    "SARSA minus AS": {
+      "mean": 0.5948109258320378,
+      "std_error": 0.02561841348047042,
+      "worst_seed": 0.46592147363038094,
+      "best_seed": 0.6434442516250201
+    },
+    "share of AS-to-optimal gap closed by SARSA": 0.28493696115892714,
+    "realized_sigma": 2.0011788403082114
+  },
+  "eta=0.3": {
+    "Optimal (DP)": {
+      "objective": 49.03339751877089,
+      "pnl_mean": 49.89326956877089,
+      "pnl_std": 6.993452088722112,
+      "final_inv_std": 1.400007349087854,
+      "max_abs_inv": 4.6994
+    },
+    "Avellaneda-Stoikov": {
+      "objective": 45.15337464965616,
+      "pnl_mean": 45.59680754965616,
+      "pnl_std": 6.044311808036103,
+      "final_inv_std": 2.9666898573999942,
+      "max_abs_inv": 4.0658
+    },
+    "Symmetric": {
+      "objective": 40.75897855697866,
+      "pnl_mean": 45.280773706978664,
+      "pnl_std": 12.23717253402679,
+      "final_inv_std": 5.776356789534386,
+      "max_abs_inv": 8.13865
+    },
+    "AS, recalibrated sigma": {
+      "objective": 41.01441055780003,
+      "pnl_mean": 41.22697500780002,
+      "pnl_std": 5.448845411496122,
+      "final_inv_std": 2.3384844659522543,
+      "max_abs_inv": 3.13295
+    },
+    "SARSA agent": {
+      "objective": 46.36628845019679,
+      "pnl_mean": 46.68241030019679,
+      "pnl_std": 6.301103967640591,
+      "final_inv_std": 1.341146390457577,
+      "max_abs_inv": 3.0862000000000003,
+      "objective_by_seed": [
+        46.3,
+        46.29,
+        46.41,
+        46.35,
+        46.49
+      ]
+    },
+    "SARSA minus AS": {
+      "mean": 1.2129138005406375,
+      "std_error": 0.026761116245575683,
+      "worst_seed": 1.1329742357215835,
+      "best_seed": 1.3361204871961831
+    },
+    "share of AS-to-optimal gap closed by SARSA": 0.3126048070993397,
+    "realized_sigma": 3.1981869078676954
+  }
+}
